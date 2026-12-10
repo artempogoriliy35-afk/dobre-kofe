@@ -1,0 +1,189 @@
+/* Кольори і шрифт (ref-2: темний фон, ref-3: тонкі великі літери) */
+body {
+  margin: 0;
+  background-color: #15100c;
+  color: #f2e8dd;
+  font-family: "Jost", "Century Gothic", sans-serif;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+h1, h2, summary, .bar, .button {
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-weight: 300;
+}
+
+/* Смуга з адресою над фото (ref-2) */
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  padding: 12px 24px;
+  background-color: #0e0a07;
+  color: #b9a593;
+  font-size: 13px;
+}
+
+/* Перший екран: фото, текст унизу зліва */
+.hero {
+  min-height: 420px;
+  display: flex;
+  align-items: flex-end;
+  background-image: linear-gradient(to top, rgba(16, 11, 8, 0.9), rgba(16, 11, 8, 0.2)), url("coffee.jpg");
+  background-size: cover;
+  background-position: center 45%;
+}
+
+.hero-text {
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  border: 1px solid #f2e8dd;
+  color: #f2e8dd;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.button.solid {
+  background-color: transparent;
+  color: #f2e8dd;
+}
+
+/* Звичайні секції */
+section {
+  padding: 32px 24px;
+  border-bottom: 1px solid rgba(242, 232, 221, 0.15);
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-size: 22px;
+}
+
+a {
+  color: #f2e8dd;
+}
+
+/* Меню, що відкривається по кліку (ref-1) */
+.menu {
+  text-align: center;
+}
+
+.menu-groups {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0 32px;
+}
+
+summary {
+  cursor: pointer;
+  padding: 12px 0;
+  font-weight: 500;
+}
+
+details[open] summary {
+  color: #d0603f;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0 0 12px;
+  margin: 0;
+}
+
+.menu li {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+}
+
+.hours {
+  background: #2a1f18;
+  border-radius: 40px;
+  padding: 12px 24px;
+}
+
+nav a {
+text-decoration: none;
+padding: 20px;
+}
+
+.cta {
+  text-align: center;
+  background: #372c25;
+}
+
+footer {
+  padding: 20px;
+}
+
+.benefits img {
+  width: 100%;
+}
+
+form label,
+form input,
+form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.benefits ul {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  gap: 8px 24px;
+  flex-wrap: wrap;
+  justify-content: center;
+} 
+
+.benefits li {
+  padding: 20px;
+  border: 1px solid #efac64;
+  border-radius: 50px;
+}
+
+.benefits h2 {
+  color: #fbf8f7;
+  text-align: center;
+}
+
+/* Телефон */
+@media (max-width: 600px) {
+  .button {
+    padding: 12px 14px;
+    letter-spacing: 0.1em;
+  }
+}
+@media (min-width: 700px) {
+  .menu-groups {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .hero h1 {
+    font-size: 56px;
+  }
+  .hero-text {
+    text-align: left;
+  }
+}
