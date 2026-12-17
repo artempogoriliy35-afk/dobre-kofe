@@ -8,7 +8,11 @@ body {
   line-height: 1.5;
 }
 
-h1, h2, summary, .bar, .button {
+h1,
+h2,
+summary,
+.bar,
+.button {
   text-transform: uppercase;
   letter-spacing: 0.25em;
   font-weight: 300;
@@ -31,7 +35,9 @@ h1, h2, summary, .bar, .button {
   min-height: 420px;
   display: flex;
   align-items: flex-end;
-  background-image: linear-gradient(to top, rgba(16, 11, 8, 0.9), rgba(16, 11, 8, 0.2)), url("coffee.jpg");
+  background-image:
+    linear-gradient(to top, rgba(16, 11, 8, 0.9), rgba(16, 11, 8, 0.2)),
+    url("coffee.jpg");
   background-size: cover;
   background-position: center 45%;
 }
@@ -62,11 +68,6 @@ h1, h2, summary, .bar, .button {
   color: #f2e8dd;
   text-decoration: none;
   font-size: 13px;
-}
-
-.button.solid {
-  background-color: transparent;
-  color: #f2e8dd;
 }
 
 /* Звичайні секції */
@@ -124,8 +125,8 @@ details[open] summary {
 }
 
 nav a {
-text-decoration: none;
-padding: 20px;
+  text-decoration: none;
+  padding: 20px;
 }
 
 .cta {
@@ -156,7 +157,7 @@ form textarea {
   gap: 8px 24px;
   flex-wrap: wrap;
   justify-content: center;
-} 
+}
 
 .benefits li {
   padding: 20px;
